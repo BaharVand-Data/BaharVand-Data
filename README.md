@@ -9,13 +9,17 @@ I started this journey with zero coding background — every repo here is proof 
 ## 🧰 What I work with
 `Excel` `Power BI` `Tableau` `SQL` `Azure` `Python (pandas)`
 
-## 📂 My Projects
-- 📊 **[Excel-Projects](https://github.com/BaharVand-Data/Excel-Projects)** — Pivot tables, dashboards, sales analysis
-- ⚡ **[PowerBI-Projects](https://github.com/BaharVand-Data/PowerBI-Projects)** — DAX, Power Query, interactive reports
-- 📈 **[Tableau-Projects](https://github.com/BaharVand-Data/Tableau-Projects)** — Custom dashboards, Gapminder analysis
-- 🗄️ **[SQL-Projects](https://github.com/BaharVand-Data/SQL-Projects)** — Joins, aggregation, database design
-- ☁️ **[Azure-Projects](https://github.com/BaharVand-Data/Azure-Projects)** — Cloud architecture & GDPR-compliant data solutions
-- 🐍 **[Python-Projects](https://github.com/BaharVand-Data/Python-Projects)** — Data structures & pandas fundamentals
+
+## 📂 Featured Projects
+ 
+| Project | Tools | Focus |
+|---|---|---|
+| 📗 **[Excel-Projects](https://github.com/BaharVand-Data/Excel-Projects)** | Excel | dashboards, sales analysis PivotTables & visualisation |
+| ⚡ **[PowerBI-Projects](https://github.com/BaharVand-Data/PowerBI-Projects)** | Power BI | DAX, Power Query, interactive reports |
+| 📈 **[Tableau-Projects](https://github.com/BaharVand-Data/Tableau-Projects)** | Tableau  | Custom dashboards, Gapminder analysis |
+| 🗄️ **[SQL-Projects](https://github.com/BaharVand-Data/SQL-Projects)** | SQL | Joins, aggregation, database design |
+| ☁️ **[Azure-Projects](https://github.com/BaharVand-Data/Azure-Projects)** | Azure | Cloud architecture & GDPR-compliant data solutions |
+| 🐍 **[Python-Projects](https://github.com/BaharVand-Data/Python-Projects)** | Python & Pandas | Data manipulation & analysis |
 
 ## 🔗 Find me
 - Tableau Public: [my dashboards](https://public.tableau.com/app/profile/baha...)
