@@ -26,9 +26,15 @@ I started this journey with zero coding background — every repo here is proof 
 | ☁️ **[Azure-Projects](https://github.com/BaharVand-Data/Azure-Projects)** | Azure | Cloud architecture & GDPR-compliant data solutions |
 | 🐍 **[Python-Projects](https://github.com/BaharVand-Data/Python-Projects)** | Python & Pandas | Data manipulation & analysis |
 
-## 🔗 Find me
-- Tableau Public: [my dashboards](https://public.tableau.com/app/profile/baha...)
-- LinkedIn: [my_Linkdin](https://www.linkedin.com/in/bahar-eshtiaghi-vand-46838a431/)
+## 📫 Let's Connect
+Open to Entry-Level Data Analyst / Data Technician opportunities in the UK.
+
+📧 [Email me](mailto:bahareshtiaghi25@gmail.com) 
+
+💼 [my_Linkdin](https://www.linkedin.com/in/bahar-eshtiaghi-vand-46838a431/) 
+
+📊  [my dashboards](https://public.tableau.com/app/profile/baha...)
+
 
 ---
 💬 *Persian & English speaker — always learning, one dataset at a time.*
